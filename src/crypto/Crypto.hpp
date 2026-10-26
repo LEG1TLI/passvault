@@ -5,7 +5,7 @@
 #include "common/Types.hpp"
 #include "crypto/SecureKey.hpp"
 
-namespace pv::Crypto {
+namespace pv::crypto {
     constexpr std::size_t kSaltBytes = 16;
 
     void init();
