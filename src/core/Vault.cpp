@@ -87,8 +87,4 @@ namespace pv {
         requireUnlocked();
         return store_.remove(id);
     }
-
-    
-    
-
 }
